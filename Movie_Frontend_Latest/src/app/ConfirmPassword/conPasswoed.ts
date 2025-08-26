@@ -12,6 +12,7 @@ export function passwordMisMatch(fg:AbstractControl): { [ key : string ] : boole
         
         {
         console.log(password)
+        console.log(password)
         console.log(confirmPassword)
             return {"passwordMisMatch1" : true};
         }
